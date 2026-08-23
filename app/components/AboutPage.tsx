@@ -1,6 +1,6 @@
 import Image from 'next/image';
-import Link from 'next/link';
 import { beliefs, desktopDisciplineLayout, disciplines, identityLabels, inspiration, journey, whoAmIImages } from './about-v2-data';
+import { PrimaryNavigation } from './PrimaryNavigation';
 
 function SectionTitle({ children, id }: { children: React.ReactNode; id: string }) {
   return (
@@ -80,10 +80,7 @@ export default function AboutPage() {
     <main className="paper-background relative isolate min-h-screen flex-1 overflow-hidden text-black">
       <ImageBand src="/images/v2/about/top-band.png" />
 
-      <nav aria-label="Primary navigation" className="mx-auto flex max-w-[1566px] justify-end gap-12 px-5 py-6 font-montserrat text-base font-semibold leading-none tracking-[-0.02em] sm:px-8 lg:gap-[84px] lg:py-7">
-        <Link href="/" className="transition-opacity hover:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">Home</Link>
-        <Link href="/projects" className="transition-opacity hover:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">Work</Link>
-      </nav>
+      <PrimaryNavigation />
 
       <section aria-labelledby="who-am-i-title" className="mx-auto max-w-[1566px] px-5 pb-16 pt-8 sm:px-8 lg:pb-32 lg:pt-12">
         <SectionTitle id="who-am-i-title">Who am I?</SectionTitle>

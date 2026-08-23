@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { CaseStudyBackLink, CaseStudyNavigation, CaseStudySectionHeading } from './CaseStudyComponents';
+import { CaseStudyBackLink, CaseStudySectionHeading } from './CaseStudyComponents';
 import { inquiryNotes, investigationCards } from './tokyo-data';
 
 export default function TokyoAntiLibraryPage() {
@@ -20,7 +20,6 @@ export default function TokyoAntiLibraryPage() {
                   <p className="mt-2 text-xs leading-relaxed text-black/80 sm:text-sm">Archasm competition entry | Team of 2 | Honorable mention @19th Rank | Architecture | App design</p>
                 </div>
               </div>
-              <CaseStudyNavigation className="2xl:absolute 2xl:right-[-200px] 2xl:top-0" />
             </div>
             <p className="mt-10 max-w-[1160px] text-xs leading-[1.35] sm:text-sm">The competition was to design a landmark 21st-century public library in Tokyo that explores the library&apos;s purpose in our digital world. The proposal was to address concerns about the declining relevance of libraries by transforming them into advanced hubs for research and knowledge sharing. Ultimately, the goal is to create a new architectural standard that serves as a blueprint for future libraries worldwide.</p>
           </header>

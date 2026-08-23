@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { CaseStudyBackLink, CaseStudyImage, CaseStudyNavigation, CaseStudySectionHeading } from './CaseStudyComponents';
+import { CaseStudyBackLink, CaseStudyImage, CaseStudySectionHeading } from './CaseStudyComponents';
 import { movieTicketImages } from './movie-ticket-data';
 
 const sections = [
@@ -29,7 +29,6 @@ export default function MovieTicketBookingPage() {
                 <h1 className="font-montserrat text-lg font-bold uppercase underline decoration-1 underline-offset-4 sm:text-xl lg:text-2xl">Movie Ticket Booking App</h1>
                 <p className="mt-2 text-xs leading-relaxed text-black/80 sm:text-sm">Google UX design Professional Certificate | User Experience design | Visual Design</p>
               </div>
-              <CaseStudyNavigation className="shrink-0" />
             </div>
             <p className="mt-10 max-w-[1160px] text-xs leading-[1.45] sm:text-sm">The mobile ticketing app is an app designed to help users book movie ticket quickly and easily so that they don&apos;t miss their favorite movies. It is also designed to do much more than just book tickets. Such as watching trailers, reading about the cast, writing movie reviews etc. The process started with first understanding the user by creating user personas, to know their goals, needs and pain points.</p>
           </header>

@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { CaseStudyBackLink, CaseStudyImage, CaseStudyNavigation, CaseStudySectionHeading } from './CaseStudyComponents';
+import { CaseStudyBackLink, CaseStudyImage, CaseStudySectionHeading } from './CaseStudyComponents';
 import { urbanSimulationImages } from './urban-simulation-data';
 
 const takeaways = [
@@ -29,7 +29,6 @@ export default function UrbanSimulationBoardGamePage() {
                 <h1 className="font-montserrat text-lg font-bold uppercase underline decoration-1 underline-offset-4 sm:text-xl lg:text-2xl">Urban Simulation Board Game</h1>
                 <p className="mt-2 text-xs leading-relaxed text-black/80 sm:text-sm">Board Game Design | System Thinking | User Testing</p>
               </div>
-              <CaseStudyNavigation className="shrink-0" />
             </div>
             <p className="mt-10 max-w-[1160px] text-xs leading-[1.45] sm:text-sm">Cities are highly dynamic entities, existing in a constant state of flux and growth. They function as complex urban ecosystems rather than static master plans. They are a system of systems, and this cannot be represented or studied through drawings and maps alone. To address these complexities and create a methodology that integrates every factor, a board game format was developed. Historically, board games were invented to simulate real scenarios and serve as platforms for strategic development.</p>
           </header>
