@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { projects } from "./components/portfolio-data";
 import { siteUrl } from "./seo";
 
-const staticRoutes = ["/", "/about"] as const;
+const staticRoutes = ["/", "/about", "/projects"] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [

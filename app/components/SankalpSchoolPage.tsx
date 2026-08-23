@@ -1,4 +1,4 @@
-import { CaseStudyBackLink, CaseStudyImage, CaseStudyNavigation, CaseStudySectionHeading } from './CaseStudyComponents';
+import { CaseStudyBackLink, CaseStudyImage, CaseStudySectionHeading } from './CaseStudyComponents';
 import {
   sankalpDesignChallenges,
   sankalpDesignCriteria,
@@ -32,7 +32,6 @@ export default function SankalpSchoolPage() {
                   <p className="mt-2 text-xs leading-relaxed text-black/80 sm:text-sm">Professional project | User-centred design | Adaptive Reuse | Benny Kuriakose and Associates</p>
                 </div>
               </div>
-              <CaseStudyNavigation className="shrink-0 2xl:absolute 2xl:right-[-200px] 2xl:top-0" />
             </div>
             <p className="mt-10 max-w-[1160px] text-xs leading-[1.45] sm:text-sm">Sankalp is a registered trust started in 1999. The trust is currently managed by 3 directors and 7 trustees. The trust majorly caters to children suffering from Autism Spectrum Disorder (ASD) and Specific Learning Disabilities (SLD). I worked in the beginning phase of the project and was responsible for the design research and the design concept.</p>
           </header>

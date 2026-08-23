@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { CaseStudyBackLink, CaseStudyImage, CaseStudyNavigation } from './CaseStudyComponents';
+import { CaseStudyBackLink, CaseStudyImage } from './CaseStudyComponents';
 import {
   drawingsArchitecturePair,
   drawingsBanner,
@@ -24,7 +24,6 @@ export default function DrawingsPage() {
                   <h1 className="font-montserrat text-xl font-bold uppercase underline decoration-1 underline-offset-4 sm:text-2xl">Drawings</h1>
                 </div>
               </div>
-              <CaseStudyNavigation className="shrink-0 2xl:absolute 2xl:right-[-200px] 2xl:top-0" />
             </div>
           </header>
 

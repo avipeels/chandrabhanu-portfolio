@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { CaseStudyBackLink, CaseStudyImage, CaseStudyNavigation, CaseStudySectionHeading } from './CaseStudyComponents';
+import { CaseStudyBackLink, CaseStudyImage, CaseStudySectionHeading } from './CaseStudyComponents';
 import {
   indianCitiesBackground,
   indianCitiesBanner,
@@ -32,7 +32,6 @@ export default function IndianCitiesNavigationPage() {
                   <p className="mt-2 text-xs leading-relaxed text-black/80 sm:text-sm">Google UX Design Professional Certificate | User Experience design | Visual Design</p>
                 </div>
               </div>
-              <CaseStudyNavigation className="shrink-0 2xl:absolute 2xl:right-[-200px] 2xl:top-0" />
             </div>
             <p className="mt-10 max-w-[1160px] text-xs leading-[1.45] sm:text-sm">The pulse of Indian city life is defined by its streets and how people move through them. This project explores the potential to redesign and elevate urban navigation tools specifically tailored for the Indian context. Starting with extensive foundational research on the anatomy and function of maps, the project synthesizes these insights to frame a clear problem statement. By mapping user personas and their primary pain points, the research seamlessly translates into targeted ideation, culminating in the final prototype.</p>
           </header>
