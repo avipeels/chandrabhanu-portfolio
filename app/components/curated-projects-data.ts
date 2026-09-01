@@ -12,10 +12,10 @@ export interface CuratedProject {
   color: string;
 }
 
-export interface MiscProject {
+interface MiscProject {
   title: string;
   href?: string;
-  image: { src: string; alt: string; position?: string };
+  image: { src: string; alt: string };
 }
 
 export const curatedProjects: readonly CuratedProject[] = [
