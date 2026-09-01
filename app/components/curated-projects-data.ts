@@ -79,3 +79,8 @@ export const miscProjects: readonly MiscProject[] = [
   { title: 'Graphic Design', image: { src: '/images/v2/drawings.png', alt: 'Illustrated calendar artwork' } },
   { title: 'Anamorphic Illusions', image: { src: '/images/v2/anamorphic_illusions.png', alt: 'Anamorphic installation' } },
 ];
+
+export const projectRoutes: readonly string[] = [
+  ...curatedProjects.map((project) => project.href),
+  ...miscProjects.flatMap((project) => (project.href ? [project.href] : [])),
+];

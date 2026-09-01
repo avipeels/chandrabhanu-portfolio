@@ -1,13 +1,7 @@
 import type { ReactNode } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-
-export interface CaseStudyImageAsset {
-  src: string;
-  alt: string;
-  width: number;
-  height: number;
-}
+import type { CaseStudyImageAsset } from './case-study-types';
 
 interface CaseStudyImageProps {
   image: CaseStudyImageAsset;

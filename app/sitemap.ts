@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { projects } from "./components/portfolio-data";
+import { projectRoutes } from "./components/curated-projects-data";
 import { siteUrl } from "./seo";
 
 const staticRoutes = ["/", "/about", "/projects"] as const;
@@ -7,7 +7,7 @@ const staticRoutes = ["/", "/about", "/projects"] as const;
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     ...staticRoutes,
-    ...projects.flatMap((project) => (project.href ? [project.href] : [])),
+    ...projectRoutes,
   ];
 
   return paths.map((path) => ({

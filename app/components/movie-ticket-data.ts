@@ -1,11 +1,6 @@
-export interface MovieCaseStudyImage {
-  src: string;
-  alt: string;
-  width: number;
-  height: number;
-}
+import type { CaseStudyImageAsset } from './case-study-types';
 
-const image = (number: number, width: number, height: number, alt: string): MovieCaseStudyImage => ({
+const image = (number: number, width: number, height: number, alt: string): CaseStudyImageAsset => ({
   src: `/images/movieapp/movie_app_${number}.png`,
   alt,
   width,

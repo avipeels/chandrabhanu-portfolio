@@ -1,14 +1,4 @@
-export interface SankalpImage {
-  src: string;
-  alt: string;
-  width: number;
-  height: number;
-}
-
-export interface SankalpAnswerSegment {
-  text: string;
-  highlight?: boolean;
-}
+import type { CaseStudyImageAsset } from './case-study-types';
 
 export const sankalpInquiryNotes = [
   'Understanding Autism Spectrum Disorder (ASD) and Specific Learning Disorder (SLD)',
@@ -69,42 +59,42 @@ export const sankalpInterviewInsights = [
   },
 ] as const;
 
-export const sankalpHeaderBanner: SankalpImage = {
+export const sankalpHeaderBanner: CaseStudyImageAsset = {
   src: '/images/sankalp/sankalp_header_banner.png',
   alt: 'Sankalp School learning environments and sensory classrooms',
   width: 1728,
   height: 449,
 };
 
-export const sankalpUserProfileAnalysis: SankalpImage = {
+export const sankalpUserProfileAnalysis: CaseStudyImageAsset = {
   src: '/images/sankalp/sankalp_user_profile_analysis.png',
   alt: 'Sankalp School user profile analysis for autism and specific learning disabilities',
   width: 1456,
   height: 515,
 };
 
-export const sankalpOverallDesignObjective: SankalpImage = {
+export const sankalpOverallDesignObjective: CaseStudyImageAsset = {
   src: '/images/sankalp/sankalp_overall_design_objective.png',
   alt: 'Overall design objective for independent and sensitive learning environments',
   width: 906,
   height: 625,
 };
 
-export const sankalpDesignGoals: SankalpImage = {
+export const sankalpDesignGoals: CaseStudyImageAsset = {
   src: '/images/sankalp/sankalp_design_goals.png',
   alt: 'Four design goals for Sankalp School',
   width: 1383,
   height: 524,
 };
 
-export const sankalpDesignCriteria: SankalpImage = {
+export const sankalpDesignCriteria: CaseStudyImageAsset = {
   src: '/images/sankalp/sankalp_design_criteria.png',
   alt: 'Eight inclusive design criteria for Sankalp School',
   width: 1459,
   height: 790,
 };
 
-export const sankalpDesignChallenges: readonly SankalpImage[] = [
+export const sankalpDesignChallenges: readonly CaseStudyImageAsset[] = [
   { src: '/images/sankalp/sankalp_design_challenge_1.png', alt: 'Existing toilet and stair conditions', width: 502, height: 330 },
   { src: '/images/sankalp/sankalp_design_challenge_2.png', alt: 'Existing staircase width study', width: 501, height: 333 },
   { src: '/images/sankalp/sankalp_design_challenge_3.png', alt: 'Existing corridor width study', width: 502, height: 333 },
@@ -113,13 +103,13 @@ export const sankalpDesignChallenges: readonly SankalpImage[] = [
   { src: '/images/sankalp/sankalp_design_challenge_6.png', alt: 'Existing asbestos roof study', width: 501, height: 328 },
 ] as const;
 
-export const sankalpInitialSketches: readonly SankalpImage[] = [
+export const sankalpInitialSketches: readonly CaseStudyImageAsset[] = [
   { src: '/images/sankalp/sankalp_initial_sketches_and_ideas_4.png', alt: 'Initial linear classroom layout sketch', width: 350, height: 587 },
   { src: '/images/sankalp/sankalp_initial_sketches_and_ideas_2.png', alt: 'Initial activity-room layout sketch', width: 337, height: 292 },
   { src: '/images/sankalp/sankalp_initial_sketches_and_ideas_3.png', alt: 'Initial sensory courtyard layout sketch', width: 569, height: 327 },
 ] as const;
 
-export const sankalpFinalProposalImages: readonly SankalpImage[] = [
+export const sankalpFinalProposalImages: readonly CaseStudyImageAsset[] = [
   { src: '/images/sankalp/sankalp_final_proposal_1.png', alt: 'Sankalp School final classroom plans and axonometric proposals', width: 1507, height: 1100 },
   { src: '/images/sankalp/sankalp_final_proposal_2.png', alt: 'Final proposal for an individual classroom', width: 491, height: 457 },
   { src: '/images/sankalp/sankalp_final_proposal_3.png', alt: 'Final proposal for a collaborative classroom', width: 525, height: 456 },

@@ -1,32 +1,27 @@
-export interface IndianCitiesImage {
-  src: string;
-  alt: string;
-  width: number;
-  height: number;
-}
+import type { CaseStudyImageAsset } from './case-study-types';
 
-export const indianCitiesBanner: IndianCitiesImage = {
+export const indianCitiesBanner: CaseStudyImageAsset = {
   src: '/images/indian_cities/ic_banner.png',
   alt: 'Map of an Indian city showing roads, waterways, and vegetation',
   width: 1728,
   height: 449,
 };
 
-export const indianCitiesBackground: IndianCitiesImage = {
+export const indianCitiesBackground: CaseStudyImageAsset = {
   src: '/images/indian_cities/ic_1.png',
   alt: 'Background research into maps, landmarks, paths, edges, nodes, and districts',
   width: 1436,
   height: 1077,
 };
 
-export const indianCitiesUserResearch: IndianCitiesImage = {
+export const indianCitiesUserResearch: CaseStudyImageAsset = {
   src: '/images/indian_cities/ic_2.png',
   alt: 'Navigation app survey findings and user comments',
   width: 1334,
   height: 623,
 };
 
-export const indianCitiesKeyInsights: IndianCitiesImage = {
+export const indianCitiesKeyInsights: CaseStudyImageAsset = {
   src: '/images/indian_cities/ic_3.png',
   alt: 'Key insights for routing, navigation guidance, and real-time updates',
   width: 1311,
@@ -52,9 +47,9 @@ export const indianCitiesCompetitiveAnalysis = [
     width: 1404,
     height: 399,
   },
-] as const satisfies readonly IndianCitiesImage[];
+] as const satisfies readonly CaseStudyImageAsset[];
 
-export const indianCitiesDesignGoals: IndianCitiesImage = {
+export const indianCitiesDesignGoals: CaseStudyImageAsset = {
   src: '/images/indian_cities/ic_7.png',
   alt: 'Design goals connecting user pain points to navigation design opportunities',
   width: 857,
@@ -74,7 +69,7 @@ export const indianCitiesVisualExploration = [
     width: 1359,
     height: 157,
   },
-] as const satisfies readonly IndianCitiesImage[];
+] as const satisfies readonly CaseStudyImageAsset[];
 
 export const indianCitiesScaleStudies = [
   {
@@ -101,7 +96,7 @@ export const indianCitiesScaleStudies = [
     title: 'Neighbourhood scale',
     scope: ['Junctions', 'Traffic signals', 'Important roads', 'Lakes', 'Landuse'],
   },
-] as const satisfies readonly (IndianCitiesImage & { title: string; scope: readonly string[] })[];
+] as const satisfies readonly (CaseStudyImageAsset & { title: string; scope: readonly string[] })[];
 
 export const indianCitiesStreetScalePhotos = [
   {
@@ -122,7 +117,7 @@ export const indianCitiesStreetScalePhotos = [
     width: 395,
     height: 248,
   },
-] as const satisfies readonly IndianCitiesImage[];
+] as const satisfies readonly CaseStudyImageAsset[];
 
 export const indianCitiesStreetScaleMaps = [
   {
@@ -137,9 +132,9 @@ export const indianCitiesStreetScaleMaps = [
     width: 412,
     height: 917,
   },
-] as const satisfies readonly IndianCitiesImage[];
+] as const satisfies readonly CaseStudyImageAsset[];
 
-export const indianCitiesAppendix: IndianCitiesImage = {
+export const indianCitiesAppendix: CaseStudyImageAsset = {
   src: '/images/indian_cities/ic_18.png',
   alt: 'User perception research mapping activity comparing actual routes and remembered routes',
   width: 1141,

@@ -1,18 +1,13 @@
-export interface DrawingsImage {
-  src: string;
-  alt: string;
-  width: number;
-  height: number;
-}
+import type { CaseStudyImageAsset } from './case-study-types';
 
-export const drawingsBanner: DrawingsImage = {
+export const drawingsBanner: CaseStudyImageAsset = {
   src: '/images/drawings/drawings_banner.png',
   alt: 'Architectural drawing collage',
   width: 1728,
   height: 449,
 };
 
-export const drawingsPlates: readonly DrawingsImage[] = [
+export const drawingsPlates: readonly CaseStudyImageAsset[] = [
   {
     src: '/images/drawings/drawings_1.png',
     alt: 'Wing forms and sectional studies',
@@ -33,7 +28,7 @@ export const drawingsPlates: readonly DrawingsImage[] = [
   },
 ] as const;
 
-export const drawingsArchitecturePair: readonly DrawingsImage[] = [
+export const drawingsArchitecturePair: readonly CaseStudyImageAsset[] = [
   {
     src: '/images/drawings/drawings_4.png',
     alt: 'Landscape site plan drawing',
@@ -48,7 +43,7 @@ export const drawingsArchitecturePair: readonly DrawingsImage[] = [
   },
 ] as const;
 
-export const drawingsStudies: readonly DrawingsImage[] = [
+export const drawingsStudies: readonly CaseStudyImageAsset[] = [
   {
     src: '/images/drawings/drawings_6.png',
     alt: 'Graphite drawing of an elephant',

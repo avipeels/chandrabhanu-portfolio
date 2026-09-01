@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { beliefs, desktopDisciplineLayout, disciplines, identityLabels, inspiration, journey, whoAmIImages } from './about-v2-data';
+import { beliefs, desktopDisciplineLayout, disciplines, identityLabels, inspiration, journey, whoAmIImages, type JourneyEntry as JourneyEntryData } from './about-v2-data';
 import { PrimaryNavigation } from './PrimaryNavigation';
 
 function SectionTitle({ children, id }: { children: React.ReactNode; id: string }) {
@@ -36,7 +36,7 @@ function VerticalCollageLabel({ children, className }: { children: React.ReactNo
   );
 }
 
-function JourneyEntry({ entry }: { entry: { year: string; detail: string } }) {
+function JourneyEntry({ entry }: { entry: JourneyEntryData }) {
   return (
     <div className="flex items-start">
       <span aria-hidden="true" className="mr-2">•</span>
@@ -46,7 +46,7 @@ function JourneyEntry({ entry }: { entry: { year: string; detail: string } }) {
   );
 }
 
-function JourneyMilestone({ labels, entry }: { labels: readonly string[]; entry: { year: string; detail: string } }) {
+function JourneyMilestone({ labels, entry }: { labels: readonly string[]; entry: JourneyEntryData }) {
   return (
     <div>
       <ul aria-label={`Disciplines for ${entry.year}`} className="mb-3 flex flex-wrap gap-3">

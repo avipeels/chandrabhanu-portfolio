@@ -1,11 +1,6 @@
-export interface UrbanSimulationImage {
-  src: string;
-  alt: string;
-  width: number;
-  height: number;
-}
+import type { CaseStudyImageAsset } from './case-study-types';
 
-const image = (number: number, width: number, height: number, alt: string): UrbanSimulationImage => ({
+const image = (number: number, width: number, height: number, alt: string): CaseStudyImageAsset => ({
   src: `/images/board_game/board_game_${number}.png`,
   alt,
   width,
