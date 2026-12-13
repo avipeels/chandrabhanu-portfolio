@@ -43,7 +43,7 @@ export default function Homepage() {
               Hi, I am Chandra.
             </h1>
 
-            <p className="mt-5 text-base leading-7 sm:text-lg sm:leading-8 lg:mt-[46px] lg:text-xl lg:leading-[42px]">
+            <p className="font-montserrat mt-5 text-base leading-7 sm:text-lg sm:leading-8 lg:mt-[46px] lg:text-xl lg:leading-[42px]">
               I am a multidisciplinary designer who enjoys connecting ideas across disciplines to solve problems creatively. My background in architecture and education built my design foundation, but I transitioned to UX for a larger mission: <strong className="font-bold">IMPACT AT SCALE.</strong> I want to move beyond exclusive design to create accessible, human-centric solutions that empower everyone, not just the elite.
             </p>
 
