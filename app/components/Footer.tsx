@@ -78,7 +78,7 @@ export default function Footer() {
 
           <div className="sm:text-right">
             <h2 className="text-base font-bold uppercase">Know More About Me</h2>
-            <ul className="mt-5 space-y-3 sm:mt-7">
+            <ul className="mt-5 space-y-3 text-sm sm:mt-7 sm:text-base">
               {contactLinks.map((link) => (
                 <li key={link.href}>
                   <a
@@ -88,7 +88,7 @@ export default function Footer() {
                       ? { target: '_blank', rel: 'noreferrer' }
                       : {})}
                   >
-                    <span className="whitespace-nowrap text-[clamp(0.65rem,1.1vw,1rem)]">{link.label}</span>
+                    <span className="min-w-0 break-all">{link.label}</span>
                     {link.mark === 'email' ? (
                       <Image
                         src="/images/v2/footer/gmail-icon.png"
