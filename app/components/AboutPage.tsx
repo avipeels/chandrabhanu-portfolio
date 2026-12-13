@@ -134,7 +134,7 @@ export default function AboutPage() {
       </section>
 
       <ImageBand src="/images/v2/about/journey-band.jpg" />
-      <section aria-labelledby="journey-title" className="mx-auto max-w-[1536px] px-5 py-14 sm:px-8 lg:py-24">
+      <section id="teaching" aria-labelledby="journey-title" className="mx-auto max-w-[1536px] px-5 py-14 sm:px-8 lg:py-24">
         <SectionTitle id="journey-title">What my journey looks like?</SectionTitle>
         <ol className="mt-10 list-none space-y-8 text-base leading-7 lg:hidden">
           {journey.map((entry, journeyIndex) => {
