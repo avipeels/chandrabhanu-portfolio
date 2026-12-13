@@ -59,32 +59,6 @@ export default function Homepage() {
         </div>
 
       </section>
-
-      <section
-        aria-labelledby="bring-to-table-title"
-        className="border-t border-[#302a61] bg-white px-5 pb-10 pt-10 sm:px-8 sm:pb-14 sm:pt-14 lg:px-6 lg:pb-16 lg:pt-[76px]"
-      >
-        <h2
-          id="bring-to-table-title"
-          className="font-bree-serif text-[28px] leading-tight text-[#302a61] sm:text-4xl lg:ml-[6.5vw] lg:text-[40px]"
-        >
-          What I can bring to the table?
-        </h2>
-        <div className="relative mt-5 overflow-hidden sm:mt-7 lg:mt-8">
-          <Image
-            src="/images/v3/bring_to_table.png"
-            alt="Ideas, strong research, a fresh perspective, architectural design background, systems thinking, design thinking, user research, problem solving, perseverance, visual design, and user experience."
-            width={1708}
-            height={687}
-            sizes="(max-width: 768px) calc(100vw - 40px), 87vw"
-            className="h-auto w-full"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-white/55"
-          />
-        </div>
-      </section>
     </main>
   );
 }
