@@ -49,7 +49,7 @@ export function CaseStudyImage({
 
 export function CaseStudyBackLink() {
   return (
-    <Link href="/projects" aria-label="Back to work" className="mb-3 block w-fit text-3xl leading-none transition-opacity hover:opacity-60 xl:absolute xl:right-full xl:top-[-3px] xl:mr-16 xl:mb-0">←</Link>
+    <Link href="/" aria-label="Back to home" className="mb-3 block w-fit text-3xl leading-none transition-opacity hover:opacity-60 xl:absolute xl:right-full xl:top-[-3px] xl:mr-16 xl:mb-0">←</Link>
   );
 }
 
