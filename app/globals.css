@@ -1,13 +1,5 @@
 @import "tailwindcss";
 
-@font-face {
-  font-family: 'Montserrat Subrayada';
-  font-style: normal;
-  font-weight: 400;
-  src: url('/fonts/montserrat-subrayada-regular.woff2') format('woff2');
-  font-display: swap;
-}
-
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -50,10 +42,6 @@ body {
 
 .font-bree-serif {
   font-family: var(--font-bree-serif), Georgia, serif;
-}
-
-.font-montserrat-subrayada {
-  font-family: 'Montserrat Subrayada', sans-serif;
 }
 
 .font-handwriting {
