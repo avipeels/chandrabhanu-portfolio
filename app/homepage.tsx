@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { CaseStudiesSection } from './components/CaseStudiesPage';
 import { PrimaryNavigation } from './components/PrimaryNavigation';
 
 export default function Homepage() {
@@ -27,7 +28,7 @@ export default function Homepage() {
           </header>
         </div>
 
-        <div className="mx-auto grid w-full max-w-[1384px] grid-cols-1 items-center gap-8 px-5 py-10 sm:px-8 sm:py-14 md:grid-cols-[minmax(0,0.82fr)_minmax(0,1fr)] md:gap-10 lg:gap-[74px] lg:py-[76px]">
+        <div className="mx-auto grid w-full max-w-[1384px] grid-cols-1 items-center gap-8 px-5 py-10 sm:px-8 sm:py-14 md:grid-cols-[minmax(0,0.82fr)_minmax(0,1fr)] md:gap-10 lg:gap-[74px] lg:px-0 lg:pt-[76px] lg:pb-12">
           <Image
             src="/images/v3/Intro.png"
             alt="Designer by curiosity, architect by training, educator by experience, and UX designer by passion."
@@ -51,7 +52,7 @@ export default function Homepage() {
               href="https://www.linkedin.com/in/chandrabhanu-dosapati"
               target="_blank"
               rel="noreferrer"
-              className="mt-8 inline-flex min-h-[52px] items-center justify-center rounded-xl bg-[#302a61] px-8 text-base font-semibold text-white transition-colors hover:bg-[#241f4b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#302a61] sm:mt-10 sm:text-lg lg:mt-[60px] lg:min-h-[52px] lg:min-w-[220px]"
+              className="mt-8 inline-flex min-h-[52px] w-full items-center justify-center rounded-xl bg-[#302a61] px-8 text-base font-semibold text-white transition-colors hover:bg-[#241f4b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#302a61] sm:mt-10 sm:w-auto sm:text-lg lg:mt-[60px] lg:min-h-[52px] lg:min-w-[220px]"
             >
               Get in Touch
             </a>
@@ -59,6 +60,8 @@ export default function Homepage() {
         </div>
 
       </section>
+
+      <CaseStudiesSection />
 
       <section
         aria-labelledby="bring-to-table-title"

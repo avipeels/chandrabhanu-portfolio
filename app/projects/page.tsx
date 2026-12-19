@@ -1,13 +1,13 @@
 import type { Metadata } from 'next';
-import CuratedProjectsPage from '../components/CuratedProjectsPage';
+import CaseStudiesPage from '../components/CaseStudiesPage';
 import { createPageMetadata } from '../seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Curated Projects | Chandra Bhanu',
-  description: 'A selection of UX, visual design, architecture, and game design projects by Chandra Bhanu.',
+  title: 'Case Studies | Chandra Bhanu',
+  description: 'Case studies in UX, visual design, architecture, and game design by Chandra Bhanu.',
   path: '/projects',
 });
 
 export default function ProjectsRoute() {
-  return <CuratedProjectsPage />;
+  return <CaseStudiesPage />;
 }
