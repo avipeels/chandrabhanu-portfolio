@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { CaseStudiesSection } from './components/CaseStudiesPage';
 import { PrimaryNavigation } from './components/PrimaryNavigation';
+import { WhatIBelieveSection } from './components/WhatIBelieveSection';
 
 export default function Homepage() {
   return (
@@ -63,6 +64,8 @@ export default function Homepage() {
 
       <CaseStudiesSection />
 
+      <WhatIBelieveSection />
+
       <section
         aria-labelledby="bring-to-table-title"
         className="border-t border-[#302a61] bg-white px-5 pb-10 pt-10 sm:px-8 sm:pb-14 sm:pt-14 lg:px-6 lg:pb-16 lg:pt-[76px]"
@@ -75,7 +78,7 @@ export default function Homepage() {
         </h2>
         <div className="relative mt-5 overflow-hidden sm:mt-7 lg:mt-8">
           <Image
-            src="/images/v3/bring_to_table.png"
+            src="/images/v3/bring_to_table_1.png"
             alt="Ideas, strong research, a fresh perspective, architectural design, systems thinking, design thinking, user research, problem solving, perseverance, visual design, and user experience."
             width={1708}
             height={687}
