@@ -60,3 +60,21 @@ body {
 .sticky-note-fold-inner {
   clip-path: polygon(0 0, 0 68%, 1% 77%, 4% 85%, 9% 93%, 17% 98%, 25% 100%, 100% 100%);
 }
+
+.carousel-chevron {
+  display: none;
+}
+
+.carousel-dots {
+  display: flex;
+}
+
+@media (min-width: 1280px) {
+  .carousel-chevron {
+    display: flex;
+  }
+
+  .carousel-dots {
+    display: none;
+  }
+}

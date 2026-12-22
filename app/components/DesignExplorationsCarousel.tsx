@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 
 interface ExplorationSlide {
   title: string;
@@ -73,7 +73,7 @@ function ExplorationVisual({ visual }: { visual: ExplorationSlide['visual'] }) {
               <li>For the Solo Worshipper</li>
             </ol>
           </div>
-          <div className="mt-[90px]">
+          <div className="mt-[50px]">
             <p className="mb-2 text-[13px] underline sm:text-sm">Final Unit</p>
             <ol className="list-decimal space-y-1 pl-4 text-[9px] leading-[1.35] sm:text-[10px]">
               <li>Four-Door Articulation: Replaces the static cabinet front with four hinged panels that allow multiple open and semi-open arrangements depending on the occasion.</li>
@@ -93,12 +93,18 @@ function ExplorationVisual({ visual }: { visual: ExplorationSlide['visual'] }) {
               </div>
             </div>
           </div>
-          <div className="grid grid-cols-[174fr_213fr_98fr] items-start gap-3">
-            <Image src="/images/v3/carousel/page2/the_final_unit_1.png" alt="Puja unit final detail" width={174} height={187} className="col-start-1 row-start-1 block h-auto w-full" />
-            <Image src="/images/v3/carousel/page2/the_final_unit_2.png" alt="Puja unit final detail" width={213} height={89} className="col-start-2 row-start-1 block h-auto w-full" />
-            <Image src="/images/v3/carousel/page2/the_final_unit_3.png" alt="Puja unit final detail" width={98} height={90} className="col-start-3 row-start-1 block h-auto w-full" />
-            <Image src="/images/v3/carousel/page2/the_final_unit_4.png" alt="Puja unit final detail" width={174} height={140} className="col-start-1 row-start-2 block h-auto w-full" />
-            <Image src="/images/v3/carousel/page2/the_final_unit_5.png" alt="Completed four-door puja unit" width={326} height={242} className="col-start-2 col-span-2 row-start-2 block h-auto w-full" />
+          <div className="mt-4 grid grid-cols-[174fr_311fr] items-start gap-3 lg:max-w-[370px]">
+            <div className="grid content-start gap-3">
+              <Image src="/images/v3/carousel/page2/the_final_unit_1.png" alt="Puja unit final detail" width={174} height={187} className="block h-auto w-full" />
+              <Image src="/images/v3/carousel/page2/the_final_unit_4.png" alt="Puja unit final detail" width={174} height={140} className="block h-auto w-full" />
+            </div>
+            <div className="grid content-start gap-3">
+              <div className="grid grid-cols-[213fr_98fr] gap-3">
+                <Image src="/images/v3/carousel/page2/the_final_unit_2.png" alt="Puja unit final detail" width={213} height={89} className="block h-auto w-full" />
+                <Image src="/images/v3/carousel/page2/the_final_unit_3.png" alt="Puja unit final detail" width={98} height={90} className="block h-auto w-full" />
+              </div>
+              <Image src="/images/v3/carousel/page2/the_final_unit_5.png" alt="Completed four-door puja unit" width={326} height={242} className="block h-auto w-full" />
+            </div>
           </div>
         </div>
       </div>
@@ -107,16 +113,16 @@ function ExplorationVisual({ visual }: { visual: ExplorationSlide['visual'] }) {
 
   if (visual === 'coffee-table') {
     return (
-      <div className="grid gap-3">
-        <div className="grid grid-cols-[minmax(0,2.1fr)_minmax(0,1fr)] gap-3">
+      <div className="grid w-full grid-cols-[minmax(0,2.153fr)_minmax(0,1fr)] items-start gap-3 lg:w-[664px] lg:max-w-full lg:grid-cols-[444px_208px]">
+        <div className="grid content-start gap-3">
           <Image src="/images/v3/carousel/page3/coffee_table_1.png" alt="Coffee table book cover mockup" width={444} height={272} className="h-auto w-full" />
-          <div className="grid gap-3">
-            <Image src="/images/v3/carousel/page3/coffee_table_2.png" alt="Coffee table book cover variation" width={208} height={129} className="h-auto w-full" />
-            <Image src="/images/v3/carousel/page3/coffee_table_3.png" alt="Coffee table book cover variation" width={207} height={132} className="h-auto w-full" />
-          </div>
+          <Image src="/images/v3/carousel/page3/coffee_table_4.png" alt="Coffee table book interior spread" width={444} height={187} className="h-auto w-full" />
+          <Image src="/images/v3/carousel/page3/coffee_table_5.png" alt="Coffee table book interior spread" width={444} height={187} className="h-auto w-full" />
         </div>
-        <Image src="/images/v3/carousel/page3/coffee_table_4.png" alt="Coffee table book interior spread" width={444} height={187} className="h-auto w-full" />
-        <Image src="/images/v3/carousel/page3/coffee_table_5.png" alt="Coffee table book interior spread" width={444} height={187} className="h-auto w-full" />
+        <div className="grid content-start gap-3">
+          <Image src="/images/v3/carousel/page3/coffee_table_2.png" alt="Coffee table book cover variation" width={208} height={129} className="h-auto w-full" />
+          <Image src="/images/v3/carousel/page3/coffee_table_3.png" alt="Coffee table book cover variation" width={207} height={132} className="h-auto w-full" />
+        </div>
       </div>
     );
   }
@@ -126,14 +132,25 @@ function ExplorationVisual({ visual }: { visual: ExplorationSlide['visual'] }) {
 
 export function DesignExplorationsCarousel() {
   const [activeIndex, setActiveIndex] = useState(0);
+  const carouselContentRef = useRef<HTMLElement>(null);
   const slide = slides[activeIndex];
 
+  const showSlide = (index: number) => {
+    setActiveIndex(index);
+
+    if (window.matchMedia('(max-width: 1279px)').matches) {
+      requestAnimationFrame(() => {
+        carouselContentRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+  };
+
   const showPreviousSlide = () => {
-    setActiveIndex((index) => (index - 1 + slides.length) % slides.length);
+    showSlide((activeIndex - 1 + slides.length) % slides.length);
   };
 
   const showNextSlide = () => {
-    setActiveIndex((index) => (index + 1) % slides.length);
+    showSlide((activeIndex + 1) % slides.length);
   };
 
   return (
@@ -145,7 +162,7 @@ export function DesignExplorationsCarousel() {
         <p className="mt-5 text-base leading-7 sm:text-lg lg:text-xl">A collection of ideas, experiments and solutions across different design disciplines.</p>
 
         <div className="relative mt-14 sm:mt-16 lg:mt-[64px]">
-          <article className="grid min-h-[980px] grid-cols-1 gap-10 overflow-hidden bg-white px-7 py-8 shadow-[0_5px_18px_rgba(0,0,0,0.14)] sm:min-h-[900px] sm:px-10 sm:py-9 lg:aspect-[1.6] lg:min-h-0 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:gap-[54px] lg:px-[64px] lg:py-[36px]">
+          <article ref={carouselContentRef} className="scroll-mt-4 grid min-h-[980px] grid-cols-1 gap-10 overflow-hidden bg-white px-7 py-8 shadow-[0_5px_18px_rgba(0,0,0,0.14)] sm:min-h-[900px] sm:px-10 sm:py-9 lg:min-h-[1000px] lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:gap-[54px] lg:px-[64px] lg:py-[36px]">
             <div className="flex flex-col">
               <h3 className="font-bree-serif text-[36px] leading-[42px] text-[#302a61] sm:text-[26px]">{slide.title}</h3>
               <div className="mt-10 space-y-8 sm:mt-11 lg:mt-[28px] lg:max-w-[620px] lg:pl-[32px] lg:space-y-8">
@@ -168,7 +185,7 @@ export function DesignExplorationsCarousel() {
             type="button"
             aria-label={`Show previous design exploration (currently ${activeIndex + 1} of ${slides.length})`}
             onClick={showPreviousSlide}
-            className="absolute left-0 top-1/2 flex h-[88px] w-14 -translate-y-1/2 items-center justify-center rounded-l-2xl bg-white text-[#5a5685] transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#302a61] sm:left-[-64px] sm:h-[124px] sm:w-16"
+            className="carousel-chevron absolute left-0 top-1/2 h-[88px] w-14 -translate-y-1/2 items-center justify-center rounded-l-2xl bg-white text-[#5a5685] transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#302a61] 2xl:left-[-64px] 2xl:h-[124px] 2xl:w-16"
           >
             <span aria-hidden="true" className="block size-5 -rotate-[135deg] border-r-[4px] border-t-[4px] border-[#5a5685] sm:size-7" />
           </button>
@@ -176,11 +193,23 @@ export function DesignExplorationsCarousel() {
             type="button"
             aria-label={`Show next design exploration (currently ${activeIndex + 1} of ${slides.length})`}
             onClick={showNextSlide}
-            className="absolute right-0 top-1/2 flex h-[88px] w-14 -translate-y-1/2 items-center justify-center rounded-r-2xl bg-white text-[#5a5685] transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#302a61] sm:right-[-64px] sm:h-[124px] sm:w-16"
+            className="carousel-chevron absolute right-0 top-1/2 h-[88px] w-14 -translate-y-1/2 items-center justify-center rounded-r-2xl bg-white text-[#5a5685] transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#302a61] 2xl:right-[-64px] 2xl:h-[124px] 2xl:w-16"
           >
             <span aria-hidden="true" className="block size-5 rotate-45 border-r-[4px] border-t-[4px] border-[#5a5685] sm:size-7" />
           </button>
         </div>
+        <nav aria-label="Design exploration slides" className="carousel-dots mt-6 justify-center gap-3">
+          {slides.map((item, index) => (
+            <button
+              key={item.title}
+              type="button"
+              aria-label={`Show ${item.title}`}
+              aria-current={activeIndex === index ? 'true' : undefined}
+              onClick={() => showSlide(index)}
+              className={`size-3 rounded-full border transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#302a61] ${activeIndex === index ? 'border-[#302a61] bg-[#302a61]' : 'border-[#5a5685] bg-transparent hover:bg-[#5a5685]/30'}`}
+            />
+          ))}
+        </nav>
         <p className="sr-only" aria-live="polite">Showing design exploration {activeIndex + 1} of {slides.length}: {slide.title}</p>
       </div>
     </section>
