@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { CaseStudiesSection } from './components/CaseStudiesPage';
+import { DesignExplorationsCarousel } from './components/DesignExplorationsCarousel';
 import { PrimaryNavigation } from './components/PrimaryNavigation';
 import { WhatIBelieveSection } from './components/WhatIBelieveSection';
 
@@ -66,13 +67,15 @@ export default function Homepage() {
 
       <WhatIBelieveSection />
 
+      <DesignExplorationsCarousel />
+
       <section
         aria-labelledby="bring-to-table-title"
-        className="border-t border-[#302a61] bg-white px-5 pb-10 pt-10 sm:px-8 sm:pb-14 sm:pt-14 lg:px-6 lg:pb-16 lg:pt-[76px]"
+        className="border-t border-[#302a61] bg-white px-5 pb-10 pt-10 sm:px-8 sm:pb-14 sm:pt-14 lg:px-[7vw] lg:pb-16 lg:pt-[76px]"
       >
         <h2
           id="bring-to-table-title"
-          className="font-bree-serif text-[28px] leading-tight text-[#302a61] sm:text-4xl lg:ml-[6.5vw] lg:text-[40px]"
+          className="font-bree-serif text-[28px] leading-tight text-[#302a61] sm:text-4xl lg:text-[40px]"
         >
           What I can bring to the table?
         </h2>
